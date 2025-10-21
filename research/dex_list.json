@@ -1,0 +1,163 @@
+{
+  "uniswap": [
+    "arbitrum",
+    "base",
+    "bsc",
+    "celo",
+    "ethereum",
+    "optimism",
+    "polygon"
+  ],
+  "pancakeswap": [
+    "aptos",
+    "arbitrum",
+    "base",
+    "bsc",
+    "linea",
+    "zksync"
+  ],
+  "osmosis": [
+    "osmosis"
+  ],
+  "pulsex": [
+    "pulsechain"
+  ],
+  "ekubo": [
+    "starknet"
+  ],
+  "rhea-finance": [
+    "near"
+  ],
+  "raydium": [
+    "solana"
+  ],
+  "swappi": [
+    "conflux"
+  ],
+  "squadswap": [
+    "bsc"
+  ],
+  "aerodrome": [
+    "base"
+  ],
+  "pumpswap": [
+    "solana"
+  ],
+  "kyo-finance": [
+    "soneium"
+  ],
+  "0xD6E4170C9097A5B5C85E8A39111bF37E47C90076": [
+    "kava"
+  ],
+  "aborean": [
+    "abstract"
+  ],
+  "abstractswap": [
+    "abstract"
+  ],
+  "sunswap": [
+    "tron"
+  ],
+  "quickswap": [
+    "base",
+    "polygon"
+  ],
+  "sparkdex": [
+    "flare"
+  ],
+  "blazeswap": [
+    "flare"
+  ],
+  "shadow-exchange": [
+    "sonic"
+  ],
+  "vvsfinance": [
+    "cronos"
+  ],
+  "cellana": [
+    "aptos"
+  ],
+  "meteoradbc": [
+    "solana"
+  ],
+  "spookyswap": [
+    "fantom"
+  ],
+  "xrpl": [
+    "xrpl"
+  ],
+  "orca": [
+    "solana"
+  ],
+  "ubeswap": [
+    "celo"
+  ],
+  "pumpfun": [
+    "solana"
+  ],
+  "camelot": [
+    "arbitrum"
+  ],
+  "blackhole": [
+    "avalanche"
+  ],
+  "kodiak": [
+    "berachain"
+  ],
+  "traderjoe": [
+    "avalanche"
+  ],
+  "9mm": [
+    "pulsechain"
+  ],
+  "babyswap": [
+    "bsc"
+  ],
+  "biswap": [
+    "bsc"
+  ],
+  "unchain-x": [
+    "bsc"
+  ],
+  "syncswap": [
+    "linea",
+    "zksync"
+  ],
+  "voltagefinance": [
+    "fuse"
+  ],
+  "apeswap": [
+    "bsc",
+    "polygon"
+  ],
+  "meteora": [
+    "solana"
+  ],
+  "horizondex": [
+    "linea"
+  ],
+  "beam-swap": [
+    "beam"
+  ],
+  "balancer": [
+    "polygon"
+  ],
+  "sushiswap": [
+    "polygon"
+  ],
+  "0xdD9EFCbDf9f422e2fc159eFe77aDD3730d48056d": [
+    "moonriver"
+  ],
+  "orbitalswap": [
+    "bsc"
+  ],
+  "0xd43f10AfC9b2DCB7B85E612734958E12124Ac84f": [
+    "bsc"
+  ],
+  "dfyn": [
+    "polygon"
+  ],
+  "dinosaureggs": [
+    "bsc"
+  ]
+}

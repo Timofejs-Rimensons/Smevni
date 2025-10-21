@@ -1,0 +1,62 @@
+{
+  "uniswap": {
+    "chains": ["arbitrum", "polygon"],
+    "fees": "0.05% - 1% depending on pool (most common: 0.3%)"
+  },
+  "pancakeswap": {
+    "chains": ["bsc", "arbitrum"],
+    "fees": "0.25% total (0.17% to LPs, 0.08% to treasury)"
+  },
+  "sushiswap": {
+    "chains": ["polygon"],
+    "fees": "0.3% total (0.25% to LPs, 0.05% to xSUSHI stakers)"
+  },
+  "quickswap": {
+    "chains": ["polygon"],
+    "fees": "0.3% total (0.25% to LPs, 0.05% to QUICK staking)"
+  },
+  "apeswap": {
+    "chains": ["bsc", "polygon"],
+    "fees": "0.3% total (0.25% to LPs, 0.05% to treasury)"
+  },
+  "biswap": {
+    "chains": ["bsc"],
+    "fees": "0.1% total (0.05% to LPs, 0.05% to treasury)"
+  },
+  "babyswap": {
+    "chains": ["bsc"],
+    "fees": "0.3% total (0.25% to LPs, 0.05% to treasury)"
+  },
+  "orbitalswap": {
+    "chains": ["bsc"],
+    "fees": "0.2% total (standard for their AMM pools)"
+  },
+  "dfyn": {
+    "chains": ["polygon"],
+    "fees": "0.3% total (0.25% to LPs, 0.05% to DFYN staking)"
+  },
+  "raydium": {
+    "chains": ["solana"],
+    "fees": "0.25% total (0.22% to LPs, 0.03% to RAY staking)"
+  },
+  "orca": {
+    "chains": ["solana"],
+    "fees": "0.3% (standard pools) or 0.01% (stable pools)"
+  },
+  "meteora": {
+    "chains": ["solana"],
+    "fees": "0.25% typical for standard AMM pools"
+  },
+  "pumpfun": {
+    "chains": ["solana"],
+    "fees": "1% buy/sell tax (0.5% to LP, 0.5% to Pump.fun)"
+  },
+  "pumpswap": {
+    "chains": ["solana"],
+    "fees": "≈1% (memecoin-style tax model)"
+  },
+  "sunswap": {
+    "chains": ["tron"],
+    "fees": "0.3% total (0.25% to LPs, 0.05% to SUN DAO)"
+  }
+}

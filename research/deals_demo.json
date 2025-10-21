@@ -1,0 +1,2529 @@
+[
+    {
+        "baseToken": "SOL",
+        "quoteToken": "TROLL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 11.015642211940957,
+            "Address": "8rR3QahvKtXPZszwWU7Avh6YEWxHRFCh6eKgsLaL8nUb",
+            "liquidity": 161020.15
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 11.323745895142114,
+            "Address": "6yUh6uJ7UpCGQXSXkrgQyFLDEcs61YXabVar34ia4p1L",
+            "liquidity": 233031.24
+        },
+        "expectedProfit": 1.0279696523610011
+    },
+    {
+        "baseToken": "SOL",
+        "quoteToken": "USDUC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 56.78591709256104,
+            "Address": "67C4rdUriP9EFbUo7CeoiFhM52Jgu9LZpe37Jk2k1tHZ",
+            "liquidity": 188555.05
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "pumpswap",
+            "PriceUsd": 57.63688760806916,
+            "Address": "BAX9M9a5FVy5cNiewwnuwkVDzhSg9psZnb4fJ9r677tN",
+            "liquidity": 1178862.27
+        },
+        "expectedProfit": 1.014985590778098
+    },
+    {
+        "baseToken": "PANDU",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 9.764e-05,
+            "Address": "DtVxQg4c6BJg5HyFR98we7hycDTeayfY9myxCE8u3pTZ",
+            "liquidity": 125457.99
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 9.852e-05,
+            "Address": "4Bn7ow3iYnaPGdhWhs8zLVw8YtUUTboQdn95rFEusR9D",
+            "liquidity": 512300.31
+        },
+        "expectedProfit": 1.0090126997132323
+    },
+    {
+        "baseToken": "CAESAR",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.01182,
+            "Address": "G1ELmJ5NZTLDZ4ABFwtAmWtkW3pG1sfiKostoKvDWtW",
+            "liquidity": 588960.51
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.01197,
+            "Address": "H9W3gRikQru7ZUs9yEGHyaDwoSGgYTGEKc9TFEjYDd1o",
+            "liquidity": 141813.85
+        },
+        "expectedProfit": 1.012690355329949
+    },
+    {
+        "baseToken": "USDC",
+        "quoteToken": "W",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "pumpswap",
+            "PriceUsd": 13.758943313153551,
+            "Address": "4gBdoceUxqqcyzgAqkN3wC5FivB34FwFJvTvgdUf6vLz",
+            "liquidity": 249221.52
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 13.89274798555154,
+            "Address": "98fb6cDaAdHoYqfT1kvJosUgyEaWB6JbNEn16YSYCLxB",
+            "liquidity": 300919.56
+        },
+        "expectedProfit": 1.009724923589886
+    },
+    {
+        "baseToken": "AVO",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.0138,
+            "Address": "GGZ2n9MNaPSZsXVYwc9Ka2oneRQeP6MELSPeqoLpjA9m",
+            "liquidity": 750568.53
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.0141,
+            "Address": "DoHo8sYbKeThpwj1XwUj8fv8bPk5QoNJZ7uaDUdoURfE",
+            "liquidity": 165940.48
+        },
+        "expectedProfit": 1.0217391304347827
+    },
+    {
+        "baseToken": "KMNO",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.05716,
+            "Address": "5E2cHo3DQnRjB3zWHKUs86RPqCeLboMgKV9WjxFwUjhV",
+            "liquidity": 467637.38
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.05758,
+            "Address": "4UopaeYzxPyHtSYcvb1Cj9U3Z8uUf3yngsrTExqi2JAh",
+            "liquidity": 145844.48
+        },
+        "expectedProfit": 1.0073477956613015
+    },
+    {
+        "baseToken": "META",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 8.3,
+            "Address": "6NRXj7eeUpxtG3qcB4nFwMsh8KMUMzrTfC8BP1e67xQ3",
+            "liquidity": 151432.52
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 8.37,
+            "Address": "2e3dimMUyj67E8GELwcD96HiJeXa4diKVkmn8A5wf4rt",
+            "liquidity": 148968.14
+        },
+        "expectedProfit": 1.008433734939759
+    },
+    {
+        "baseToken": "PENGU",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "pumpswap",
+            "PriceUsd": 0.02142,
+            "Address": "9qKxzRejsV6Bp2zkefXWCbGvg61c3hHei7ShXJ4FythA",
+            "liquidity": 3037588.34
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.02156,
+            "Address": "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
+            "liquidity": 6608726.39
+        },
+        "expectedProfit": 1.0065359477124183
+    },
+    {
+        "baseToken": "PENGU",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.02143,
+            "Address": "J9yamhT7DgmCWoZd5DUx3Wz7HAaCF9M6sTdVXQ8xzUps",
+            "liquidity": 102875.97
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.02204,
+            "Address": "C6ELogyx2aAd4FfMS9YcVQ284sPvD454hNaFGj7WFYYh",
+            "liquidity": 5912427.06
+        },
+        "expectedProfit": 1.028464769015399
+    },
+    {
+        "baseToken": "MOBY",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.01083,
+            "Address": "AemYRZmJryzAQ9Z4RLfUBLnPRUY5ecooc94EJvemfti4",
+            "liquidity": 1061419.41
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.0109,
+            "Address": "EPsYCPk2iCdi8BYJdU6wfUkDhudMCUHs397Te4mCiiUc",
+            "liquidity": 108504.37
+        },
+        "expectedProfit": 1.0064635272391507
+    },
+    {
+        "baseToken": "WBTC",
+        "quoteToken": "cbBTC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 107660.86,
+            "Address": "53oyyjgybx6dH7i5aGeKfBUi3xPJQDeBkaENPri57x2H",
+            "liquidity": 466591.63
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 110213.63,
+            "Address": "8GuXrPq6deS1ZzNXYmBjVZ5P48cAmKGrhhpdAn2FURPC",
+            "liquidity": 1742483.52
+        },
+        "expectedProfit": 1.023711216871201
+    },
+    {
+        "baseToken": "DUPE",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.009321,
+            "Address": "E6fxEvk5ACwzmvnKMs9TKy3MCfb7hL1Z8cGi8LbDkAgc",
+            "liquidity": 429033.6
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.009524,
+            "Address": "2vh4287iSY87oZxdT9LpS8vnRZzaWeJ47WiR71A9tX4P",
+            "liquidity": 570647.91
+        },
+        "expectedProfit": 1.021778779100955
+    },
+    {
+        "baseToken": "SOL",
+        "quoteToken": "URANUS",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 6.112469437652812,
+            "Address": "24A3UwLnuuhGJP97EMe29XxXdneBkxFo34ZChCFeJm2F",
+            "liquidity": 348683.98
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 6.161429451632779,
+            "Address": "BgdLpSBcEny1QZLMQGxW42az4iAb38ijwq5bxyHTs1mV",
+            "liquidity": 131744.06
+        },
+        "expectedProfit": 1.0080098582871226
+    },
+    {
+        "baseToken": "SOL",
+        "quoteToken": "USELESS",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 3.2927230819888043,
+            "Address": "C7hyRzjt3b5n6qDQW9VzpGQdTH49QW7BJKMaZefZqBFa",
+            "liquidity": 231486.11
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 3.408316291751875,
+            "Address": "BBXyTX5UfbASibLRo3iaptuwF5846njxm7M4xFQTQz3d",
+            "liquidity": 610263.8
+        },
+        "expectedProfit": 1.0351056578050446
+    },
+    {
+        "baseToken": "USDC",
+        "quoteToken": "USELESS",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 3.331112591605596,
+            "Address": "CYtD4YdcexX2g95pUjs5WHRVR6EXjFgUBDAYNWyxe7dj",
+            "liquidity": 106729.96
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 3.370407819346141,
+            "Address": "9Ux4vtd8juEH4NMF4ae3tXYpKBdeCUUipX8z3EficKme",
+            "liquidity": 288456.4
+        },
+        "expectedProfit": 1.0117964273677116
+    },
+    {
+        "baseToken": "ORE",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 36.15,
+            "Address": "27ExzqiGapKFd6NhffapRfdSkuykTVUqY5qeuNnrzBNm",
+            "liquidity": 270036.73
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 36.36,
+            "Address": "GgaDTFbqdgjoZz3FP7zrtofGwnRS4E6MCzmmD5Ni1Mxj",
+            "liquidity": 446719.8
+        },
+        "expectedProfit": 1.0058091286307054
+    },
+    {
+        "baseToken": "NYAN",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.004115,
+            "Address": "4oFc6fBb3uVwmRMn6wg1W2kGpBq9xLRZLfRjWaKPB8xF",
+            "liquidity": 117814.57
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.004182,
+            "Address": "3BfzLnxHVaYJNrAP6SxfT7Z8nFe5ybKL6JMTuCrNR8zZ",
+            "liquidity": 213690.6
+        },
+        "expectedProfit": 1.0162818955042527
+    },
+    {
+        "baseToken": "PAYAI",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.003728,
+            "Address": "AQcBbrwGmgzwimvfwNdBTGTgn8mq2u74NerGta5mGB2o",
+            "liquidity": 433366.63
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.003751,
+            "Address": "3VjYNyF7uaBE4nuWP7YV57wVTaeANqYHuRHBzWt8TTJM",
+            "liquidity": 125655.85
+        },
+        "expectedProfit": 1.0061695278969958
+    },
+    {
+        "baseToken": "TRUMP",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 5.81,
+            "Address": "A8nPhpCJqtqHdqUk35Uj9Hy2YsGXFkCZGuNwvkD3k7VC",
+            "liquidity": 126443.34
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 5.85,
+            "Address": "9d9mb8kooFfaD3SctgZtkxQypkshx6ezhbKio89ixyy2",
+            "liquidity": 286277450.97
+        },
+        "expectedProfit": 1.0068846815834767
+    },
+    {
+        "baseToken": "SOL",
+        "quoteToken": "TRUMP",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.1706484641638225,
+            "Address": "GQsPr4RJk9AZkkfWHud7v4MtotcxhaYzZHdsPCg9vNvW",
+            "liquidity": 232637.13
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.18181818181818182,
+            "Address": "4CTUHtiHrPHFT4Zc1qNScrposmM7xfupU7EVDWCR7PZw",
+            "liquidity": 115050.56
+        },
+        "expectedProfit": 1.0654545454545457
+    },
+    {
+        "baseToken": "AVICI",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.8033,
+            "Address": "Bf92QeQSKLfwqs3HyXBdiSfnPdi5UaJq3m9Hi3FHK9Mw",
+            "liquidity": 149580.59
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.812,
+            "Address": "J7z6TZgWecZughSLJ41FsttUBTjH5oX3CQ5ZmD182BpD",
+            "liquidity": 104888.44
+        },
+        "expectedProfit": 1.0108303249097474
+    },
+    {
+        "baseToken": "JitoSOL",
+        "quoteToken": "KYROS",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 9.514747859181732,
+            "Address": "CRokeuexkQMMcvG2EywhLW6fRZr7zPTnAs9PtsWDPwCw",
+            "liquidity": 231111.77
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 9.633911368015413,
+            "Address": "7yqknqE3UZ9HMnxSGzqjtw4PQoNUmQgbVDsKAaiYRwXB",
+            "liquidity": 135838.46
+        },
+        "expectedProfit": 1.0125240847784198
+    },
+    {
+        "baseToken": "JTO",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 1.063,
+            "Address": "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ",
+            "liquidity": 126347.63
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 1.071,
+            "Address": "JVoPtWWDsRcLvQosu5fWc2CaNF6jEtJzbxdPtcEuvZo",
+            "liquidity": 114506.43
+        },
+        "expectedProfit": 1.0075258701787395
+    },
+    {
+        "baseToken": "LAUNCHCOIN",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.06604,
+            "Address": "KB13mkt2w3Aux4GmT2DU4Wy4B3zyYNEmPWc5UtVqpJ7",
+            "liquidity": 158029.32
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.06714,
+            "Address": "YrrUStgPugDp8BbfosqDeFssen6sA75ZS1QJvgnHtmY",
+            "liquidity": 955595.61
+        },
+        "expectedProfit": 1.016656571774682
+    },
+    {
+        "baseToken": "RAY",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 1.82,
+            "Address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+            "liquidity": 5946764.1
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 1.83,
+            "Address": "61R1ndXxvsWXXkWSyNkCxnzwd3zUNB8Q2ibmkiLPC8ht",
+            "liquidity": 209599.57
+        },
+        "expectedProfit": 1.0054945054945055
+    },
+    {
+        "baseToken": "MIRAI",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.002588,
+            "Address": "Ao6DRFQ39ey3y18q3nzFbcwhsDhtcd6yx8EkgmeWjztD",
+            "liquidity": 505126.35
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.002601,
+            "Address": "9i3KGG5MgcevhN8epSEwN3KHcumCDuuaszNuUHnMpJv7",
+            "liquidity": 184744.92
+        },
+        "expectedProfit": 1.0050231839258115
+    },
+    {
+        "baseToken": "MEW",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.001863,
+            "Address": "ENrEBzFdNp8mZ11j1wXYZ5mbyX5yA3Z4t9ALbBKtZ2RD",
+            "liquidity": 831563.2
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.001874,
+            "Address": "EowpY5U8gXssLrsQ5zxchWtHtbvdiAyvXKQ7Wk4mNfTt",
+            "liquidity": 428230.01
+        },
+        "expectedProfit": 1.0059044551798175
+    },
+    {
+        "baseToken": "SOL",
+        "quoteToken": "SPDR",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 87.1839581517001,
+            "Address": "EPjmSZkD9kqqWvL4ghS4LzvQzGk71o5iK5advaK2Aegt",
+            "liquidity": 206222.97
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 87.71929824561403,
+            "Address": "CyLBEHfCYK1jVsTe8kdE3Pw3VSgF3U47UHBzt1znT5jT",
+            "liquidity": 854708.63
+        },
+        "expectedProfit": 1.006140350877193
+    },
+    {
+        "baseToken": "JLP",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 5.33,
+            "Address": "A7b863SSz4VXJfpbTrt8Cj3NF1fCgWZgLXZ4P12BMPxL",
+            "liquidity": 132763.43
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 5.36,
+            "Address": "5cuy7pMhTPhVZN9xuhgSbykRb986siGJb6vnEtkuBrSU",
+            "liquidity": 235060.72
+        },
+        "expectedProfit": 1.0056285178236397
+    },
+    {
+        "baseToken": "JLP",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 5.35,
+            "Address": "G7ixPyiyNeggVf1VanSetFMNbVuVCPtimJmd9axfQqng",
+            "liquidity": 147320.12
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 5.4,
+            "Address": "4P2jc3LDPnQjoYcKADir3kga5wK2pxmUagwwapK4qRNJ",
+            "liquidity": 114944.02
+        },
+        "expectedProfit": 1.0093457943925235
+    },
+    {
+        "baseToken": "cbBTC",
+        "quoteToken": "zBTC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 9.086165286614452e-06,
+            "Address": "4z3sxEbjTZbg6UP74uzwJ4J3YYYsX5kGmkQ7GsWPbvuZ",
+            "liquidity": 2933006.28
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 9.302134346819475e-06,
+            "Address": "GYbGuxyaRpgXwJnn4vhJtgVjQKvWwnrKVY3atmVMUb4S",
+            "liquidity": 889489.69
+        },
+        "expectedProfit": 1.02376899972568
+    },
+    {
+        "baseToken": "WBTC",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.00025722943322066685,
+            "Address": "C3km5MDqBiA3eVBsy8r6D8AtTr4J8j2TpRTiXaydkiCx",
+            "liquidity": 115030.8
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.000259900250283941,
+            "Address": "DYmirDZoK5WW63HGLWLRyKfkGMKknGhzqts98gPVQ1BX",
+            "liquidity": 299802.16
+        },
+        "expectedProfit": 1.0103830149988433
+    },
+    {
+        "baseToken": "GIGA",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.006459,
+            "Address": "4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar",
+            "liquidity": 3108955.58
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.006492,
+            "Address": "44bUbBQxukyZ8rr3B5W8L3Gm8dm1QcL7gERD32zL7vpY",
+            "liquidity": 333802.57
+        },
+        "expectedProfit": 1.0051091500232234
+    },
+    {
+        "baseToken": "SOL",
+        "quoteToken": "neet",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "pumpswap",
+            "PriceUsd": 29.446407538280333,
+            "Address": "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy",
+            "liquidity": 1877498.09
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 29.940119760479043,
+            "Address": "BkocTzcvrhjwy38EYVyvhhVydeyqedasLVCJ8Z2HFyCN",
+            "liquidity": 358414.99
+        },
+        "expectedProfit": 1.0167664670658683
+    },
+    {
+        "baseToken": "LIKE",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.006826,
+            "Address": "GmaDNMWsTYWjaXVBjJTHNmCWAKU6cn5hhtWWYEZt4odo",
+            "liquidity": 197750.05
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.006889,
+            "Address": "HRdHaHEEVhbeLD49qJF2QfkvPmm5DQsBSH5JdghXDmqZ",
+            "liquidity": 123793.88
+        },
+        "expectedProfit": 1.0092294169352476
+    },
+    {
+        "baseToken": "SOL",
+        "quoteToken": "aura",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 13.462574044157243,
+            "Address": "9ViX1VductEoC2wERTSp2TuDxXPwAf69aeET8ENPJpsN",
+            "liquidity": 4708751.79
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 13.555645926528399,
+            "Address": "2MgvHxqEosoLtcJGKZcN4ouCVZVZ2qVFb6SZzyeWfdjF",
+            "liquidity": 107025.78
+        },
+        "expectedProfit": 1.0069133794225296
+    },
+    {
+        "baseToken": "KLED",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.03142,
+            "Address": "H4uj7z5LExamnP127jAQ5zsk2uqhLrqB3JttMMmZLdNx",
+            "liquidity": 374296.34
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.03211,
+            "Address": "4SBYWY5UuxybWuj8FwHdFXUN6mbtACrqbJwiZ9mXworP",
+            "liquidity": 1267119.5
+        },
+        "expectedProfit": 1.0219605346912795
+    },
+    {
+        "baseToken": "SOL",
+        "quoteToken": "mSOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.003987717829086414,
+            "Address": "9EQMEzJdE2LDAY1hw1RytpufdwAXzatYfQ3M2UuT9b88",
+            "liquidity": 725518.77
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.004086636697997548,
+            "Address": "EGyhb2uLAsRUbRx9dNFBjMVYnFaASWMvD6RE1aEf2LxL",
+            "liquidity": 202991.12
+        },
+        "expectedProfit": 1.024805884756845
+    },
+    {
+        "baseToken": "MNDE",
+        "quoteToken": "mSOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.1068,
+            "Address": "BVXNG6BrL2Tn3NmppnMeXHjBHTaQSnSnLE99JKwZSWPg",
+            "liquidity": 2029742.63
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 0.108,
+            "Address": "5qzLXeZnNE1nvX3ftadPnHTZedBvcE3JKxnx8xiJtgrG",
+            "liquidity": 589280.76
+        },
+        "expectedProfit": 1.0112359550561798
+    },
+    {
+        "baseToken": "FLUID",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 4.53,
+            "Address": "Gis8fU4MutdDa6tHCouMV5Xfgo7hER2fKQWG3v9aQ16U",
+            "liquidity": 729520.45
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 4.57,
+            "Address": "4mPKhtkMtRXyQcgSjzog14nnonHowvLhB4fyVkMfSECA",
+            "liquidity": 551758.29
+        },
+        "expectedProfit": 1.0088300220750552
+    },
+    {
+        "baseToken": "USDC",
+        "quoteToken": "WLFI",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "raydium",
+            "PriceUsd": 7.886435331230284,
+            "Address": "zHGN3Kh1miQSuehUWD1TPYTxkCkUrtT8foNxtASsiKJ",
+            "liquidity": 144876.92
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 7.955449482895784,
+            "Address": "4UUMuTFCmznhNfFkG21hU33bkArJdNLWK4XyF2tpnVVn",
+            "liquidity": 116025.39
+        },
+        "expectedProfit": 1.0087509944311854
+    },
+    {
+        "baseToken": "SPX",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "solana",
+            "Dex": "orca",
+            "PriceUsd": 0.9812,
+            "Address": "AgeSxtVWWMojFWYNrXKnVp9cFuC5CQ7M4rzmrseLxfUj",
+            "liquidity": 870824.54
+        },
+        "sell": {
+            "chainId": "solana",
+            "Dex": "meteora",
+            "PriceUsd": 0.9884,
+            "Address": "GsoT9rKiau3btzdnddBk6BNLsrnj7q278MJadVXp8u1a",
+            "liquidity": 120428.76
+        },
+        "expectedProfit": 1.0073379535262943
+    },
+    {
+        "baseToken": "POOCOIN",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.5063,
+            "Address": "0x746a3f1a3863cf839bf0702c083cCA888AbA6EE8",
+            "liquidity": 166214.12
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.5196,
+            "Address": "0x0c5DA0f07962dd0256c079248633f2b43CaD6f62",
+            "liquidity": 1471158.3
+        },
+        "expectedProfit": 1.0262690104681018
+    },
+    {
+        "baseToken": "1ozt",
+        "quoteToken": "USDZ",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "uniswap",
+            "PriceUsd": 0.8849557522123894,
+            "Address": "0x1cb49D79c9Cb2052Fb09a25da976c70936870B0e",
+            "liquidity": 8699143.42
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 4187.44,
+            "Address": "0x452a2fA07B5b11585B9f2Dc79165b5255f42D5A6",
+            "liquidity": 208438227.67
+        },
+        "expectedProfit": 4731.807199999999
+    },
+    {
+        "baseToken": "RTO",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 1.299e-09,
+            "Address": "0x1a6aa7d7E091ee2F0aB22BD165d59430c1E3CFBB",
+            "liquidity": 222680.25
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "0x267cd46FF9d8CAE04E5106C9be56a74fb0a97485",
+            "PriceUsd": 1.306e-09,
+            "Address": "0xC704fb16820AA5f44707aBAF3F0BC243b853dAa5",
+            "liquidity": 179896.26
+        },
+        "expectedProfit": 1.0053887605850655
+    },
+    {
+        "baseToken": "ETH",
+        "quoteToken": "SOL",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.005313213963126295,
+            "Address": "0xa585Bf3F293dC86Ef78324A3bB992AE888254299",
+            "liquidity": 218689.49
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "unchain-x",
+            "PriceUsd": 0.005420054200542005,
+            "Address": "0x1CC4504a0d5254167520E2E36c35c82a932816Fd",
+            "liquidity": 105333.26
+        },
+        "expectedProfit": 1.020108401084011
+    },
+    {
+        "baseToken": "WBNB",
+        "quoteToken": "YU",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "uniswap",
+            "PriceUsd": 1.7280110592707794,
+            "Address": "0x73234630bD159384c8d43f145407312d64614f43",
+            "liquidity": 103195.76
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 1.7406440382941688,
+            "Address": "0x66B6D48755360330A0fDb7bF5438d3AdaDD0F28c",
+            "liquidity": 370393.9
+        },
+        "expectedProfit": 1.0073107049608354
+    },
+    {
+        "baseToken": "SINGULARRY",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.01015,
+            "Address": "0xEeFF64823c63F87FA6539ea702ca71221329E7D8",
+            "liquidity": 107201.23
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "thena",
+            "PriceUsd": 0.01024,
+            "Address": "0x356706a98C728084b1E40C4F351f5335daAF8E65",
+            "liquidity": 237585.69
+        },
+        "expectedProfit": 1.0088669950738918
+    },
+    {
+        "baseToken": "COSA",
+        "quoteToken": "PIRATE",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 49.01960784313725,
+            "Address": "0x6F410e81579d93bdC99CF2ed5088B33484B06191",
+            "liquidity": 2094572.31
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 49.504950495049506,
+            "Address": "0xb66B81A3772B3B1F267cFE3A9Ec32dfACA7dB389",
+            "liquidity": 2088826.38
+        },
+        "expectedProfit": 1.00990099009901
+    },
+    {
+        "baseToken": "BTCB",
+        "quoteToken": "COSA",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 106930.67,
+            "Address": "0xB2B6c2882eEE0129623308A7BCf13d9a62ed7ECA",
+            "liquidity": 20285268.12
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 107604.7,
+            "Address": "0x880CF5a587bdE2d8f6c14aa645a98DA1AD5602Bd",
+            "liquidity": 20127238.27
+        },
+        "expectedProfit": 1.0063034300636104
+    },
+    {
+        "baseToken": "EPS",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.02696,
+            "Address": "0xddE420cbB3794ebD8FFC3Ac69F9c78e5d1411870",
+            "liquidity": 131278.22
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.02783,
+            "Address": "0xf9045866e7b372DeF1EFf3712CE55FAc1A98dAF0",
+            "liquidity": 201656.58
+        },
+        "expectedProfit": 1.0322700296735905
+    },
+    {
+        "baseToken": "Broccoli",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.02407,
+            "Address": "0xA5067360b13Fc7A2685Dc82dcD1bF2B4B8D7868B",
+            "liquidity": 2302808.97
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.02424,
+            "Address": "0x9Eb0BC7a207f77811eE365729d00152622a745B7",
+            "liquidity": 815579.58
+        },
+        "expectedProfit": 1.0070627336933942
+    },
+    {
+        "baseToken": "CCDAO",
+        "quoteToken": "TPT",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.0004392,
+            "Address": "0x3014aCC57DDE05b90cc2D57Af65E8BA61482EC04",
+            "liquidity": 167788.22
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "uniswap",
+            "PriceUsd": 77.51937984496124,
+            "Address": "0xb5b41135Ed9b99FFC2B6f2Ac8dF579d16204F328",
+            "liquidity": 182238.09
+        },
+        "expectedProfit": 176501.3202298753
+    },
+    {
+        "baseToken": "USDX",
+        "quoteToken": "sUSDX",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.9090909090909091,
+            "Address": "0xaBE8AD63400ccCb1036680F300576F605e1e6CD1",
+            "liquidity": 8495841.8
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 1.0074,
+            "Address": "0x4C2bDEB6830c39a4Ec9fB30C1c9908ae199c1040",
+            "liquidity": 8477031.53
+        },
+        "expectedProfit": 1.1081400000000001
+    },
+    {
+        "baseToken": "BabyNeiro",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 1.806e-12,
+            "Address": "0x7500E0634a2D7da9963Bb2bB1150abc110CDC4E1",
+            "liquidity": 522730.42
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 1.855e-12,
+            "Address": "0xbd7fbd48eA8a6Abbe3C99B27fF4887BCa95E526F",
+            "liquidity": 143515.61
+        },
+        "expectedProfit": 1.0271317829457365
+    },
+    {
+        "baseToken": "1ozt",
+        "quoteToken": "USDZ",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "uniswap",
+            "PriceUsd": 0.8849557522123894,
+            "Address": "0x1cb49D79c9Cb2052Fb09a25da976c70936870B0e",
+            "liquidity": 8699143.42
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 4187.44,
+            "Address": "0x452a2fA07B5b11585B9f2Dc79165b5255f42D5A6",
+            "liquidity": 208438227.67
+        },
+        "expectedProfit": 4731.807199999999
+    },
+    {
+        "baseToken": "TST",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.02057,
+            "Address": "0x16969FA79651Bae11736F2f6576a86fE2726b42B",
+            "liquidity": 1660252.69
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.02071,
+            "Address": "0xB36C81707E5CA2BD6F68cD6b71B3178d29c48a4b",
+            "liquidity": 256507.22
+        },
+        "expectedProfit": 1.0068060281964024
+    },
+    {
+        "baseToken": "WBNB",
+        "quoteToken": "\u54c8\u57fa\u7c73",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 18.55976243504083,
+            "Address": "0xcDFE5Db17c92a8bAf896d1736b042C644FC62b10",
+            "liquidity": 448518.51
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 18.674136321195146,
+            "Address": "0xc33bACFf9141Da689875e6381c1932348aB4c5CB",
+            "liquidity": 1757935.97
+        },
+        "expectedProfit": 1.0061624649859944
+    },
+    {
+        "baseToken": "SAFEMARS",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 1.085e-08,
+            "Address": "0xfA83874a1eCE9b9Ea6dcdA94ebD18aF2eDa0D15D",
+            "liquidity": 505328.01
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 1.133e-08,
+            "Address": "0x2D3a6b1621b0ff8d5C8d4345957037Ded9303226",
+            "liquidity": 4008412.12
+        },
+        "expectedProfit": 1.0442396313364055
+    },
+    {
+        "baseToken": "VELVET",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.2024,
+            "Address": "0x5D2913a8EA284E486000177852c87EA4D64D03D6",
+            "liquidity": 1868343.73
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.204,
+            "Address": "0xF0d536c0338b730cb8E8Ebe78FE7D0f51f6E9c50",
+            "liquidity": 481984.06
+        },
+        "expectedProfit": 1.007905138339921
+    },
+    {
+        "baseToken": "COSA",
+        "quoteToken": "PIRATE",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 49.01960784313725,
+            "Address": "0x6F410e81579d93bdC99CF2ed5088B33484B06191",
+            "liquidity": 2094572.31
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 49.504950495049506,
+            "Address": "0xb66B81A3772B3B1F267cFE3A9Ec32dfACA7dB389",
+            "liquidity": 2088826.38
+        },
+        "expectedProfit": 1.00990099009901
+    },
+    {
+        "baseToken": "THE",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "thena",
+            "PriceUsd": 0.2566,
+            "Address": "0x63Db6ba9E512186C2FAaDaCEF342FB4A40dc577c",
+            "liquidity": 264741.37
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "thena",
+            "PriceUsd": 0.2586,
+            "Address": "0x51Bd5e6d3da9064D59BcaA5A76776560aB42cEb8",
+            "liquidity": 612932.16
+        },
+        "expectedProfit": 1.0077942322681217
+    },
+    {
+        "baseToken": "BabyDoge",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 1.006e-09,
+            "Address": "0xc736cA3d9b1E90Af4230BD8F9626528B3D4e0Ee0",
+            "liquidity": 17198912.27
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 1.012e-09,
+            "Address": "0x61db764C20a2EBfB7e8a7a5AFb0b2Dd85A4CEF5f",
+            "liquidity": 12721450.97
+        },
+        "expectedProfit": 1.0059642147117296
+    },
+    {
+        "baseToken": "USDC",
+        "quoteToken": "USDT",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "0xC6B7ee49D386bAe4FD501F2d2f8d18828F1f6285",
+            "PriceUsd": 0.4065040650406504,
+            "Address": "0x1e40450F8E21BB68490D7D91Ab422888Fb3D60f1",
+            "liquidity": 1045879.96
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "squadswap",
+            "PriceUsd": 0.9996900960702182,
+            "Address": "0xEfcB55270c5fe85FC8EB6a311dc5Aa9479839F0D",
+            "liquidity": 113516.2
+        },
+        "expectedProfit": 2.4592376363327366
+    },
+    {
+        "baseToken": "KOMA",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.01858,
+            "Address": "0x5a76A552f857Aa4Dc505740B6821278Bf158AdC2",
+            "liquidity": 273309.94
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.01869,
+            "Address": "0x0eC12dB33551AFBa853b691B4EDf49196eA0e99A",
+            "liquidity": 2648214.09
+        },
+        "expectedProfit": 1.0059203444564047
+    },
+    {
+        "baseToken": "USDX",
+        "quoteToken": "sUSDX",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.9090909090909091,
+            "Address": "0xaBE8AD63400ccCb1036680F300576F605e1e6CD1",
+            "liquidity": 8495841.8
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 1.0074,
+            "Address": "0x4C2bDEB6830c39a4Ec9fB30C1c9908ae199c1040",
+            "liquidity": 8477031.53
+        },
+        "expectedProfit": 1.1081400000000001
+    },
+    {
+        "baseToken": "BETH",
+        "quoteToken": "ETH",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "bakeryswap",
+            "PriceUsd": 4170.51,
+            "Address": "0xFb72D7C0f1643c96c197A98E5f36eBcf7597d0E3",
+            "liquidity": 3213455.3
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 4195.51,
+            "Address": "0x99d865Ed50D2C32c1493896810FA386c1Ce81D91",
+            "liquidity": 399980.59
+        },
+        "expectedProfit": 1.0059944707002262
+    },
+    {
+        "baseToken": "LTC",
+        "quoteToken": "USDT",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 92.072,
+            "Address": "0x6B9E3825E39203277F8FD33371e36b5188B26410",
+            "liquidity": 171803.25
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "uniswap",
+            "PriceUsd": 92.64,
+            "Address": "0x026428e531F30b2714ceFf3781d7cDF5d278E96A",
+            "liquidity": 121806.32
+        },
+        "expectedProfit": 1.006169085063863
+    },
+    {
+        "baseToken": "FIST",
+        "quoteToken": "MSN",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 6.339968109960406e-05,
+            "Address": "0xDD95c8a545E98D2C6De4D20aBCC44b104da1E6E5",
+            "liquidity": 34290059.24
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "fstswap",
+            "PriceUsd": 0.007336218912772357,
+            "Address": "0x4863A1C6500D297090D9DC351F37a4918d768FE7",
+            "liquidity": 264244.66
+        },
+        "expectedProfit": 115.71381410021276
+    },
+    {
+        "baseToken": "BTCB",
+        "quoteToken": "ETH",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "mdex",
+            "PriceUsd": 0.000257774478264456,
+            "Address": "0x577d005912C49B1679B4c21E334FdB650E92C077",
+            "liquidity": 132204.57
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.00026225380923657917,
+            "Address": "0xD4dCA84E1808da3354924cD243c66828cf775470",
+            "liquidity": 5170430.02
+        },
+        "expectedProfit": 1.017376937400016
+    },
+    {
+        "baseToken": "BTCB",
+        "quoteToken": "WBNB",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "apeswap",
+            "PriceUsd": 107518.39,
+            "Address": "0x1E1aFE9D9c5f290d8F6996dDB190bd111908A43D",
+            "liquidity": 312334.72
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "bakeryswap",
+            "PriceUsd": 108216.37,
+            "Address": "0x58521373474810915b02FE968D1BCBe35Fc61E09",
+            "liquidity": 123422.16
+        },
+        "expectedProfit": 1.0064917266711304
+    },
+    {
+        "baseToken": "BTCB",
+        "quoteToken": "BUSD",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "0x571521f8c16f3c4eD5f2490f19187bA7A5A3CBDf",
+            "PriceUsd": 105941.85,
+            "Address": "0x197880438436C426392570cb4782432EC9135f62",
+            "liquidity": 215984.72
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 107962.94,
+            "Address": "0xF45cd219aEF8618A92BAa7aD848364a158a24F33",
+            "liquidity": 507877.25
+        },
+        "expectedProfit": 1.0190773523399865
+    },
+    {
+        "baseToken": "BTCB",
+        "quoteToken": "COSA",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 106801.017,
+            "Address": "0xB2B6c2882eEE0129623308A7BCf13d9a62ed7ECA",
+            "liquidity": 20285264.65
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 107604.7,
+            "Address": "0x880CF5a587bdE2d8f6c14aa645a98DA1AD5602Bd",
+            "liquidity": 20127238.27
+        },
+        "expectedProfit": 1.0075250500657684
+    },
+    {
+        "baseToken": "ADS",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.8402,
+            "Address": "0xc0B51c7042be877BEdEEE2103F3F6667e32bEE97",
+            "liquidity": 312100.49
+        },
+        "sell": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.8486,
+            "Address": "0x16a92c8f5fc3087690bc09389fa7e038c47fa26b4f0ca978509d366a62982185",
+            "liquidity": 1393078.78
+        },
+        "expectedProfit": 1.0099976196143776
+    },
+    {
+        "baseToken": "DOT",
+        "quoteToken": "ETH",
+        "buy": {
+            "chainId": "base",
+            "Dex": "uniswap",
+            "PriceUsd": 2.97,
+            "Address": "0x68d466f1e56adc139913a1c362639f045c83e6706adfc6d770ca4ac3fd436da6",
+            "liquidity": 867372.84
+        },
+        "sell": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 3.0063,
+            "Address": "0x68d466f1e56adc139913a1c362639f045c83e6706adfc6d770ca4ac3fd436da6",
+            "liquidity": 931011.57
+        },
+        "expectedProfit": 1.0122222222222221
+    },
+    {
+        "baseToken": "OORT",
+        "quoteToken": "USDT",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.03625,
+            "Address": "0x5dE8249a02507f8701489D251ab2E498a2bb19b4",
+            "liquidity": 174948.96
+        },
+        "sell": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.1137,
+            "Address": "0x531eC9d0Deb8B144cCE8C85a0033fdDa939bff0D",
+            "liquidity": 166255.2
+        },
+        "expectedProfit": 3.136551724137931
+    },
+    {
+        "baseToken": "USDT",
+        "quoteToken": "VOW",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 22.722108611679165,
+            "Address": "0xC6585bc17b53792f281a9739579DD60535c1F9FB",
+            "liquidity": 203927.03
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 22.99379167624741,
+            "Address": "0x144b632e957dc93A324a60f06Ff19E26958c0F99",
+            "liquidity": 147923.77
+        },
+        "expectedProfit": 1.0119567716716487
+    },
+    {
+        "baseToken": "WAGMI",
+        "quoteToken": "WKAVA",
+        "buy": {
+            "chainId": "kava",
+            "Dex": "wagmi",
+            "PriceUsd": 0.001689,
+            "Address": "0xE14B372d7F2a5f720c2DDB5287d81334beeF25a6",
+            "liquidity": 479287.31
+        },
+        "sell": {
+            "chainId": "kava",
+            "Dex": "kinetix",
+            "PriceUsd": 0.001778,
+            "Address": "0xc81Fde7F51e432EA173e87BB3d0c5670fC7b7FF9",
+            "liquidity": 476339.01
+        },
+        "expectedProfit": 1.0526939017169923
+    },
+    {
+        "baseToken": "AVAIL",
+        "quoteToken": "USDT",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.009196,
+            "Address": "0x5ed54FE795a56D71D1a4B0D716D111b846A4bE03",
+            "liquidity": 853771.89
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.009516,
+            "Address": "0xD5d76BC33EfbDD147B4987a2EA5935E26DA9dBC0",
+            "liquidity": 437697.04
+        },
+        "expectedProfit": 1.0347977381470206
+    },
+    {
+        "baseToken": "FBTC",
+        "quoteToken": "WBTC",
+        "buy": {
+            "chainId": "mantle",
+            "Dex": "agni",
+            "PriceUsd": 9.003529833871369e-06,
+            "Address": "0x3B9Ee1Bb1DF98a2271BC656151E1F672823938Ff",
+            "liquidity": 2796272.06
+        },
+        "sell": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 110313.42,
+            "Address": "0x9dbe5dFfAEB4Ac2e0ac14F8B4e08b3bc55De5232",
+            "liquidity": 11695790.02
+        },
+        "expectedProfit": 12252241291.521
+    },
+    {
+        "baseToken": "G",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "uniswap",
+            "PriceUsd": 0.00733,
+            "Address": "0xb0BB2C1d32c7B27F21eEC4402C6D1c38795C090a",
+            "liquidity": 203611.5
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.007383,
+            "Address": "0xF8D8E277FdFd6947c8b163652A24F2585321f369",
+            "liquidity": 183477.97
+        },
+        "expectedProfit": 1.007230559345157
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "fBOMB",
+        "buy": {
+            "chainId": "optimism",
+            "Dex": "velodrome",
+            "PriceUsd": 30.902348578491967,
+            "Address": "0x814e2d6E8f7477329BB6C196111A08464ABE11DD",
+            "liquidity": 176693.38
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 31.456432840515888,
+            "Address": "0x4F9Dc2229f2357B27C22db56cB39582c854Ad6d5",
+            "liquidity": 1736817.86
+        },
+        "expectedProfit": 1.017930166719094
+    },
+    {
+        "baseToken": "fBOMB",
+        "quoteToken": "wstETH",
+        "buy": {
+            "chainId": "optimism",
+            "Dex": "velodrome",
+            "PriceUsd": 0.03257,
+            "Address": "0xebEC066F1c9B0fC310045C1FBD451c6700c47ED9",
+            "liquidity": 753634.36
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.03295,
+            "Address": "0xBd1F3d188de7eE07B1b323C0D26D6720CAfB8780",
+            "liquidity": 530345.38
+        },
+        "expectedProfit": 1.0116671783850169
+    },
+    {
+        "baseToken": "ETH",
+        "quoteToken": "vDOT",
+        "buy": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.2066115702479339,
+            "Address": "0xaa73a142ee6a70b2f2e3311c9dee917f1210be2abbc4385467935ceaaadab8a0",
+            "liquidity": 121801.21
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "uniswap",
+            "PriceUsd": 0.21321961620469082,
+            "Address": "0xaa73a142ee6a70b2f2e3311c9dee917f1210be2abbc4385467935ceaaadab8a0",
+            "liquidity": 116212.13
+        },
+        "expectedProfit": 1.0319829424307034
+    },
+    {
+        "baseToken": "VLR",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "ethereum",
+            "Dex": "balancer",
+            "PriceUsd": 0.0101,
+            "Address": "0x4446d101E91D042b5d08b62fdE126E307F1aCD57",
+            "liquidity": 2562463.51
+        },
+        "sell": {
+            "chainId": "optimism",
+            "Dex": "beethovenx",
+            "PriceUsd": 0.01042,
+            "Address": "0x9620b74077e2A9f118cD37ef60001Aeb327EC1a7",
+            "liquidity": 252501.06
+        },
+        "expectedProfit": 1.0316831683168317
+    },
+    {
+        "baseToken": "EVAA",
+        "quoteToken": "USDT",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 4.52,
+            "Address": "0x26deB24a2623Cf54452Ab5183E2C34551831D54d",
+            "liquidity": 1532391.62
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 4.56,
+            "Address": "0x0f740Db99137b77bbA88d6e812bf05560a127Ada",
+            "liquidity": 228905.58
+        },
+        "expectedProfit": 1.008849557522124
+    },
+    {
+        "baseToken": "USDe",
+        "quoteToken": "sUSDe",
+        "buy": {
+            "chainId": "mantle",
+            "Dex": "merchantmoe",
+            "PriceUsd": 0.8403361344537815,
+            "Address": "0xE50019C79Cbd7C49cfFA7C3f8080EA238DE75962",
+            "liquidity": 8315007.05
+        },
+        "sell": {
+            "chainId": "berachain",
+            "Dex": "beraswap",
+            "PriceUsd": 0.9998,
+            "Address": "0x1E1FF653525875bF0F4d41D897Fe46F0fA3c2dC7-0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2-0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34",
+            "liquidity": 6505001.97
+        },
+        "expectedProfit": 1.189762
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "ezETH",
+        "buy": {
+            "chainId": "linea",
+            "Dex": "syncswap",
+            "PriceUsd": 0.00023488569287756112,
+            "Address": "0xd4ef7826eD0f49cd6228F1BDEAD6ee57e99aaAC5",
+            "liquidity": 126976.13
+        },
+        "sell": {
+            "chainId": "linea",
+            "Dex": "syncswap",
+            "PriceUsd": 0.00025942086885237395,
+            "Address": "0x1aAfbf140CEa1E6a09A419B5F30aB8Feaae93BE7",
+            "liquidity": 1253821.22
+        },
+        "expectedProfit": 1.1044558128434083
+    },
+    {
+        "baseToken": "HTX",
+        "quoteToken": "TRX",
+        "buy": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 2.003e-06,
+            "Address": "0xAcA1973A26692742A783d63dc198C99fb0fDc98d",
+            "liquidity": 3689485.18
+        },
+        "sell": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 2.025e-06,
+            "Address": "0x92A94b65B7979F6240dbaE2490DdCad3C437998E",
+            "liquidity": 3749842.15
+        },
+        "expectedProfit": 1.0109835247129306
+    },
+    {
+        "baseToken": "GAME",
+        "quoteToken": "USDT",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.002542,
+            "Address": "0x7f2D0a96791E70a2d6700238daD1e9793E75016F",
+            "liquidity": 932384.63
+        },
+        "sell": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.002577,
+            "Address": "0x280cd4daebb02b6ab26cbd97747831b2902947584e67c9e126f6bdee408aa428",
+            "liquidity": 111575.21
+        },
+        "expectedProfit": 1.0137686860739574
+    },
+    {
+        "baseToken": "AUSD",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "avalanche",
+            "Dex": "unknown",
+            "PriceUsd": 0.1576,
+            "Address": "0x12A0d0F4Ea75A01C69eD6bfD20aa7d1ef1550458",
+            "liquidity": 2323297.92
+        },
+        "sell": {
+            "chainId": "polygon",
+            "Dex": "quickswap",
+            "PriceUsd": 1.0027,
+            "Address": "0x6DE6e95DeFc0904001c64b19a187a347cb8023c0",
+            "liquidity": 903183.31
+        },
+        "expectedProfit": 6.3623096446700504
+    },
+    {
+        "baseToken": "LBTC",
+        "quoteToken": "cbBTC",
+        "buy": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 107754.21,
+            "Address": "0xA44D3Bb767d953711EA4Bce8C0F01f4d7D299aF6",
+            "liquidity": 6212525.96
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "equalizer",
+            "PriceUsd": 265536697.35,
+            "Address": "0x5a775ac84D0ccB48A404CfD23D44ee14AE75d221",
+            "liquidity": 110824.64
+        },
+        "expectedProfit": 2464.2814174035516
+    },
+    {
+        "baseToken": "VANA",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 2.6,
+            "Address": "0x7F3C5aB7EFF0aC57B9538F88D1558709acb45821",
+            "liquidity": 382973.07
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 2.62,
+            "Address": "0x06E437f232A08ecAA502B85ae2F098be3853A875",
+            "liquidity": 385579.02
+        },
+        "expectedProfit": 1.0076923076923077
+    },
+    {
+        "baseToken": "Anon",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.8703,
+            "Address": "0x3BEeCeF57Aa5d220a17a3a710d9eC48560Bc0257",
+            "liquidity": 125371.22
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.8791,
+            "Address": "0x3667af77FF1481aca513d2C97A32C0ac31ba813D",
+            "liquidity": 185951.95
+        },
+        "expectedProfit": 1.0101114558198323
+    },
+    {
+        "baseToken": "MIA",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.04806,
+            "Address": "0x4875fE7B1a3dDCcf0758881cde082C463F7D31C6",
+            "liquidity": 710743.06
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.04963,
+            "Address": "0x0688eFeda95873B620B8F04923Fdf7d152487ee4",
+            "liquidity": 141860.35
+        },
+        "expectedProfit": 1.0326674989596338
+    },
+    {
+        "baseToken": "QUICK",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "polygon",
+            "Dex": "quickswap",
+            "PriceUsd": 0.01851,
+            "Address": "0x022df0b3341B3A0157EEA97dD024A93f7496D631",
+            "liquidity": 103183.64
+        },
+        "sell": {
+            "chainId": "polygon",
+            "Dex": "quickswap",
+            "PriceUsd": 0.01861,
+            "Address": "0x14Ef96A0f7d738Db906bdD5260E46AA47B1e6E45",
+            "liquidity": 122455.04
+        },
+        "expectedProfit": 1.005402485143166
+    },
+    {
+        "baseToken": "USDC",
+        "quoteToken": "USDT0",
+        "buy": {
+            "chainId": "polygon",
+            "Dex": "quickswap",
+            "PriceUsd": 0.9969,
+            "Address": "0x2cF7252e74036d1Da831d11089D326296e64a728",
+            "liquidity": 636180.67
+        },
+        "sell": {
+            "chainId": "polygon",
+            "Dex": "sushiswap",
+            "PriceUsd": 1.0021,
+            "Address": "0x4B1F1e2435A9C96f7330FAea190Ef6A7C8D70001",
+            "liquidity": 357958.68
+        },
+        "expectedProfit": 1.005216170127395
+    },
+    {
+        "baseToken": "CES",
+        "quoteToken": "USDT0",
+        "buy": {
+            "chainId": "polygon",
+            "Dex": "uniswap",
+            "PriceUsd": 1.99,
+            "Address": "0x296b95DD0E8B726c4e358b0683ff0B6d675C35E9",
+            "liquidity": 112154.59
+        },
+        "sell": {
+            "chainId": "polygon",
+            "Dex": "uniswap",
+            "PriceUsd": 5.0044,
+            "Address": "0xe01B4426aCBD1D01cCD520927419A202415DD909",
+            "liquidity": 1582187347.88
+        },
+        "expectedProfit": 2.514773869346734
+    },
+    {
+        "baseToken": "VANA",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 2.6,
+            "Address": "0x7F3C5aB7EFF0aC57B9538F88D1558709acb45821",
+            "liquidity": 382973.07
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 2.62,
+            "Address": "0x06E437f232A08ecAA502B85ae2F098be3853A875",
+            "liquidity": 385579.02
+        },
+        "expectedProfit": 1.0076923076923077
+    },
+    {
+        "baseToken": "cbBTC",
+        "quoteToken": "tBTC",
+        "buy": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 9.248080214148546e-06,
+            "Address": "0x488d6ea6064eEE9352fdCDB7BC50d98A7fF3AD4E",
+            "liquidity": 593484.58
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "quickswap",
+            "PriceUsd": 9.320380241688644e-06,
+            "Address": "0xEb58703922961813C19Fa755E83F1396FF9c99B0",
+            "liquidity": 179523.31
+        },
+        "expectedProfit": 1.007817841742926
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "tBTC",
+        "buy": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 9.261014564519775e-06,
+            "Address": "0xA33f162da19C7273BA1205BFD9D4340dA2446E3a",
+            "liquidity": 605492.15
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 9.316181125938746e-06,
+            "Address": "0x2722C8f9B5E2aC72D1f225f8e8c990E449ba0078",
+            "liquidity": 304852.81
+        },
+        "expectedProfit": 1.0059568593737367
+    },
+    {
+        "baseToken": "AUSD",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "avalanche",
+            "Dex": "unknown",
+            "PriceUsd": 0.1576,
+            "Address": "0x12A0d0F4Ea75A01C69eD6bfD20aa7d1ef1550458",
+            "liquidity": 2323297.92
+        },
+        "sell": {
+            "chainId": "polygon",
+            "Dex": "quickswap",
+            "PriceUsd": 1.0027,
+            "Address": "0x6DE6e95DeFc0904001c64b19a187a347cb8023c0",
+            "liquidity": 903183.31
+        },
+        "expectedProfit": 6.3623096446700504
+    },
+    {
+        "baseToken": "ORDER",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.2144,
+            "Address": "0xB49EAe16E45faeBAa406e57C93263A5FCBC0C8d3",
+            "liquidity": 741175.41
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.2156,
+            "Address": "0x27bd426eC343845995c527d634c4E07f0608AaCd",
+            "liquidity": 502605.04
+        },
+        "expectedProfit": 1.0055970149253732
+    },
+    {
+        "baseToken": "ARB",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "spartadex",
+            "PriceUsd": 0.3099,
+            "Address": "0x2d17EbAdaEfC0B99E38C79B015EacE06277e8906",
+            "liquidity": 176467.25
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.3217,
+            "Address": "0x92fd143A8FA0C84e016C2765648B9733b0aa519e",
+            "liquidity": 126449.04
+        },
+        "expectedProfit": 1.0380767989674087
+    },
+    {
+        "baseToken": "SYK",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 0.03213,
+            "Address": "0xe83b6714f7b8d94187d8457592CE6FCf82453cf4",
+            "liquidity": 244899.44
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.03356,
+            "Address": "0x198e98719Fc79197f6436e3570b102ff9C83337f",
+            "liquidity": 216373.1
+        },
+        "expectedProfit": 1.0445066915655152
+    },
+    {
+        "baseToken": "GMX",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 10.24,
+            "Address": "0x80A9ae39310abf666A87C743d6ebBD0E8C42158E",
+            "liquidity": 9144844.65
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 10.31,
+            "Address": "0xC99be44383BC8d82357F5A1D9ae9976EE9d75bee",
+            "liquidity": 105558.64
+        },
+        "expectedProfit": 1.0068359375
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "wstETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.00021170383480326364,
+            "Address": "0x35218a1cbaC5Bbc3E57fd9Bd38219D37571b3537",
+            "liquidity": 624733.22
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 0.0002232108478686377,
+            "Address": "0x5201f6482EEA49c90FE609eD9d8F69328bAc8ddA",
+            "liquidity": 106570.19
+        },
+        "expectedProfit": 1.0543542967753396
+    },
+    {
+        "baseToken": "EVA",
+        "quoteToken": "WBTC",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "pancakeswap",
+            "PriceUsd": 9.13467331074085e-06,
+            "Address": "0x57dF9434CAb6Bc174899287Fad42058dA712AE85",
+            "liquidity": 17968017.09
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 27.021,
+            "Address": "0x076994463D511aDBe0C113b93DCB084A839b0D80",
+            "liquidity": 2753100.5
+        },
+        "expectedProfit": 2958069.66279
+    },
+    {
+        "baseToken": "WBTC",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "sushiswap",
+            "PriceUsd": 107510.83,
+            "Address": "0x515e252b2b5c22b4b2b6Df66c2eBeeA871AA4d69",
+            "liquidity": 156482.66
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 108596.027,
+            "Address": "0x2f5e87C9312fa29aed5c179E456625D79015299c",
+            "liquidity": 65317771.47
+        },
+        "expectedProfit": 1.0100938389183676
+    },
+    {
+        "baseToken": "VANA",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 2.6,
+            "Address": "0x7F3C5aB7EFF0aC57B9538F88D1558709acb45821",
+            "liquidity": 382973.07
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 2.62,
+            "Address": "0x06E437f232A08ecAA502B85ae2F098be3853A875",
+            "liquidity": 385579.02
+        },
+        "expectedProfit": 1.0076923076923077
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "uSOL",
+        "buy": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.00536135535063264,
+            "Address": "0x0225Ba893D5f8Ecd6d2022f9dEC59b34F61098A1",
+            "liquidity": 666416.62
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "uniswap",
+            "PriceUsd": 0.005390544984097892,
+            "Address": "0xab04A352D4EC8d0F1812A4E5EBe7807Fa67acD48",
+            "liquidity": 1097529.72
+        },
+        "expectedProfit": 1.0054444504339388
+    },
+    {
+        "baseToken": "USDe",
+        "quoteToken": "sUSDe",
+        "buy": {
+            "chainId": "mantle",
+            "Dex": "merchantmoe",
+            "PriceUsd": 0.8403361344537815,
+            "Address": "0xE50019C79Cbd7C49cfFA7C3f8080EA238DE75962",
+            "liquidity": 8315007.05
+        },
+        "sell": {
+            "chainId": "berachain",
+            "Dex": "beraswap",
+            "PriceUsd": 0.9998,
+            "Address": "0x1E1FF653525875bF0F4d41D897Fe46F0fA3c2dC7-0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2-0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34",
+            "liquidity": 6504999.4
+        },
+        "expectedProfit": 1.189762
+    },
+    {
+        "baseToken": "USDC",
+        "quoteToken": "USD\u20ae0",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "arbswap",
+            "PriceUsd": 0.9971083856815237,
+            "Address": "0x17F74f88D2283C7c6DDB0f7CC6CF581E134812A5",
+            "liquidity": 196898.79
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "spartadex",
+            "PriceUsd": 1.0026067776218168,
+            "Address": "0x6aeb4449b6364f6f0a5B59b30A490dddf38602bC",
+            "liquidity": 193681.39
+        },
+        "expectedProfit": 1.00551433727692
+    },
+    {
+        "baseToken": "ETH",
+        "quoteToken": "vDOT",
+        "buy": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.2066115702479339,
+            "Address": "0xaa73a142ee6a70b2f2e3311c9dee917f1210be2abbc4385467935ceaaadab8a0",
+            "liquidity": 121801.21
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "uniswap",
+            "PriceUsd": 0.21321961620469082,
+            "Address": "0xaa73a142ee6a70b2f2e3311c9dee917f1210be2abbc4385467935ceaaadab8a0",
+            "liquidity": 116212.13
+        },
+        "expectedProfit": 1.0319829424307034
+    },
+    {
+        "baseToken": "ETHFI",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 1.0018,
+            "Address": "0x7e9cb8aD4a7683070E233F3Eb1D07d87272b9b26",
+            "liquidity": 100193.71
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 1.0093,
+            "Address": "0x0f143FC50d6c71Fee95D6Ec1030e62D788507b84",
+            "liquidity": 204939.67
+        },
+        "expectedProfit": 1.0074865242563387
+    },
+    {
+        "baseToken": "WBTC",
+        "quoteToken": "tBTC",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 9.221720027842217e-06,
+            "Address": "0x889af944e95788f770983062B13B5A52E367029B",
+            "liquidity": 256355.79
+        },
+        "sell": {
+            "chainId": "optimism",
+            "Dex": "velodrome",
+            "PriceUsd": 110888.73,
+            "Address": "0x6e57B9E54ea043a829584B22182ad22bF446926C",
+            "liquidity": 1212640.53
+        },
+        "expectedProfit": 12024733961.2572
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "ZRO",
+        "buy": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.5780346820809249,
+            "Address": "0xA4463789e8F3c6A599B3dFB608DDe55513Bcf289",
+            "liquidity": 247867.97
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 0.5813953488372093,
+            "Address": "0x105ba85d9047dAF3f9FE941D8188d4b9A6900388",
+            "liquidity": 119039.6
+        },
+        "expectedProfit": 1.005813953488372
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "cbBTC",
+        "buy": {
+            "chainId": "base",
+            "Dex": "quickswap",
+            "PriceUsd": 9.186518196609312e-06,
+            "Address": "0xd800B7e8C0949dFFBD59E3DF9527a22E311C0e7b",
+            "liquidity": 273518.32
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "uniswap",
+            "PriceUsd": 9.236580887463623e-06,
+            "Address": "0x4fE4a5F570B046e3704Acd72fef6c508a310D3aA",
+            "liquidity": 103883.44
+        },
+        "expectedProfit": 1.0054495827236034
+    },
+    {
+        "baseToken": "ETH",
+        "quoteToken": "cbBTC",
+        "buy": {
+            "chainId": "base",
+            "Dex": "uniswap",
+            "PriceUsd": 9.194348858972111e-06,
+            "Address": "0x8fe985a6a484e89af85189f7efc20de0183d0c3415bf2a9ceefa5a7d1af879e5",
+            "liquidity": 102504.99
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "uniswap",
+            "PriceUsd": 9.240477133884904e-06,
+            "Address": "0x2c9ba05f9226dcd6ec6442ed22907dd8d50ebc3cacfb9b67cad10e90636f1a73",
+            "liquidity": 241407.83
+        },
+        "expectedProfit": 1.0050170246550716
+    },
+    {
+        "baseToken": "ORDER",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.2171,
+            "Address": "0xB49EAe16E45faeBAa406e57C93263A5FCBC0C8d3",
+            "liquidity": 747902.73
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.2182,
+            "Address": "0x27bd426eC343845995c527d634c4E07f0608AaCd",
+            "liquidity": 531281.96
+        },
+        "expectedProfit": 1.0050667894979273
+    },
+    {
+        "baseToken": "USDX",
+        "quoteToken": "sUSDX",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.9090909090909091,
+            "Address": "0xaBE8AD63400ccCb1036680F300576F605e1e6CD1",
+            "liquidity": 8495841.8
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 1.0074,
+            "Address": "0x4C2bDEB6830c39a4Ec9fB30C1c9908ae199c1040",
+            "liquidity": 8477031.53
+        },
+        "expectedProfit": 1.1081400000000001
+    },
+    {
+        "baseToken": "PEAS",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 1.71,
+            "Address": "0x23D17764F41AEa93fdbb5beffA83571f0bF3f8b2",
+            "liquidity": 231112.36
+        },
+        "sell": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 1.73,
+            "Address": "0x44C95bf226A6A1385beacED2bb3328D6aFb044a3",
+            "liquidity": 214974.15
+        },
+        "expectedProfit": 1.0116959064327486
+    },
+    {
+        "baseToken": "Anon",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.8711,
+            "Address": "0x3BEeCeF57Aa5d220a17a3a710d9eC48560Bc0257",
+            "liquidity": 125427.07
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.878,
+            "Address": "0x3667af77FF1481aca513d2C97A32C0ac31ba813D",
+            "liquidity": 185840.81
+        },
+        "expectedProfit": 1.0079210194007577
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "fBOMB",
+        "buy": {
+            "chainId": "optimism",
+            "Dex": "velodrome",
+            "PriceUsd": 30.902348578491967,
+            "Address": "0x814e2d6E8f7477329BB6C196111A08464ABE11DD",
+            "liquidity": 176693.38
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 31.36762860727729,
+            "Address": "0x4F9Dc2229f2357B27C22db56cB39582c854Ad6d5",
+            "liquidity": 1741771.57
+        },
+        "expectedProfit": 1.015056461731493
+    },
+    {
+        "baseToken": "fBOMB",
+        "quoteToken": "wstETH",
+        "buy": {
+            "chainId": "optimism",
+            "Dex": "velodrome",
+            "PriceUsd": 0.03272,
+            "Address": "0xebEC066F1c9B0fC310045C1FBD451c6700c47ED9",
+            "liquidity": 757087.28
+        },
+        "sell": {
+            "chainId": "base",
+            "Dex": "aerodrome",
+            "PriceUsd": 0.03295,
+            "Address": "0xBd1F3d188de7eE07B1b323C0D26D6720CAfB8780",
+            "liquidity": 530345.38
+        },
+        "expectedProfit": 1.0070293398533008
+    },
+    {
+        "baseToken": "LINK",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 17.86,
+            "Address": "0xe8795cF9c2309eCfe05Df028eB0F21D5D6e3a951",
+            "liquidity": 451748.3
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 17.98,
+            "Address": "0x91308bC9Ce8Ca2db82aA30C65619856cC939d907",
+            "liquidity": 362513.35
+        },
+        "expectedProfit": 1.0067189249720045
+    },
+    {
+        "baseToken": "WETH",
+        "quoteToken": "ezETH",
+        "buy": {
+            "chainId": "linea",
+            "Dex": "syncswap",
+            "PriceUsd": 0.00023488569287756112,
+            "Address": "0xd4ef7826eD0f49cd6228F1BDEAD6ee57e99aaAC5",
+            "liquidity": 126976.13
+        },
+        "sell": {
+            "chainId": "linea",
+            "Dex": "syncswap",
+            "PriceUsd": 0.0002582617281170318,
+            "Address": "0x1aAfbf140CEa1E6a09A419B5F30aB8Feaae93BE7",
+            "liquidity": 1259834.22
+        },
+        "expectedProfit": 1.0995208986681702
+    },
+    {
+        "baseToken": "CRV",
+        "quoteToken": "WETH",
+        "buy": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.5347,
+            "Address": "0xa95b0F5a65a769d82AB4F3e82842E45B8bbAf101",
+            "liquidity": 943291.06
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "uniswap",
+            "PriceUsd": 0.5381,
+            "Address": "0xBA80CEdE54Bf09f8160F7d6AD4a9d6ae3a9852d9",
+            "liquidity": 113712.93
+        },
+        "expectedProfit": 1.0063587058163457
+    },
+    {
+        "baseToken": "USDX",
+        "quoteToken": "sUSDX",
+        "buy": {
+            "chainId": "bsc",
+            "Dex": "pancakeswap",
+            "PriceUsd": 0.9090909090909091,
+            "Address": "0xaBE8AD63400ccCb1036680F300576F605e1e6CD1",
+            "liquidity": 8495841.8
+        },
+        "sell": {
+            "chainId": "arbitrum",
+            "Dex": "camelot",
+            "PriceUsd": 1.0074,
+            "Address": "0x4C2bDEB6830c39a4Ec9fB30C1c9908ae199c1040",
+            "liquidity": 8477031.53
+        },
+        "expectedProfit": 1.1081400000000001
+    },
+    {
+        "baseToken": "FBTC",
+        "quoteToken": "WBTC",
+        "buy": {
+            "chainId": "mantle",
+            "Dex": "agni",
+            "PriceUsd": 9.003529833871369e-06,
+            "Address": "0x3B9Ee1Bb1DF98a2271BC656151E1F672823938Ff",
+            "liquidity": 2796272.06
+        },
+        "sell": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 110313.42,
+            "Address": "0x9dbe5dFfAEB4Ac2e0ac14F8B4e08b3bc55De5232",
+            "liquidity": 11695790.02
+        },
+        "expectedProfit": 12252241291.521
+    },
+    {
+        "baseToken": "AUSD",
+        "quoteToken": "USDC",
+        "buy": {
+            "chainId": "avalanche",
+            "Dex": "unknown",
+            "PriceUsd": 0.1123,
+            "Address": "0x12A0d0F4Ea75A01C69eD6bfD20aa7d1ef1550458",
+            "liquidity": 1723297.92
+        },
+        "sell": {
+            "chainId": "polygon",
+            "Dex": "quickswap",
+            "PriceUsd": 1.0027,
+            "Address": "0x6DE6e95DeFc0904001c64b19a187a347cb8023c0",
+            "liquidity": 903183.31
+        },
+        "expectedProfit": 8.928762243989315
+    },
+    {
+        "baseToken": "DOT",
+        "quoteToken": "ETH",
+        "buy": {
+            "chainId": "base",
+            "Dex": "uniswap",
+            "PriceUsd": 3.0031,
+            "Address": "0x68d466f1e56adc139913a1c362639f045c83e6706adfc6d770ca4ac3fd436da6",
+            "liquidity": 873750.88
+        },
+        "sell": {
+            "chainId": "ethereum",
+            "Dex": "uniswap",
+            "PriceUsd": 3.067,
+            "Address": "0x68d466f1e56adc139913a1c362639f045c83e6706adfc6d770ca4ac3fd436da6",
+            "liquidity": 934931.39
+        },
+        "expectedProfit": 1.0212780127201893
+    }
+]
